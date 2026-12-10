@@ -1,22 +1,92 @@
 <!DOCTYPE html>
-<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
-<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
-<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
-<!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
-<html>
-    <head>
-        <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <title></title>
-        <meta name="description" content="">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link rel="stylesheet" href="">
-    </head>
-    <body>
-        <!--[if lt IE 7]>
-            <p class="browsehappy">You are using an <strong>outdated</strong> browser. Please <a href="#">upgrade your browser</a> to improve your experience.</p>
-        <![endif]-->
-        
-        <script src="" async defer></script>
-    </body>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>AluCarro</title>
+    <link rel='stylesheet' href='styles.css'>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="bootstrap-5.3.8-dist/js/bootstrap.min.js" rel="script">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    
+    <nav class="navbar navbar-expand-lg navbar-alucarro sticky-top">
+        <div class="container">
+            <!-- Logótipo / Marca -->
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
+                <i class="bi bi-car-front-fill me-2 fs-3"></i>
+                <span>Alu<span class="brand-accent">Carro</span></span>
+            </a>
+
+            <!-- Botão Hambúrguer (Mobile) -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarAluCarro" aria-controls="navbarAluCarro" aria-expanded="false" aria-label="Alternar navegação">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Links de Navegação -->
+            <div class="collapse navbar-collapse" id="navbarAluCarro">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Início</a>
+                    </li>
+
+                    <!-- Dropdown: Frota -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="dropdownFrota" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            A Nossa Frota
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="dropdownFrota">
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-fuel-pump me-2"></i>Citadinos & Económicos</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-truck-front me-2"></i>SUVs & Familiares</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-gem me-2"></i>Gama Executiva & Luxo</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-lightning-charge-fill me-2"></i>100% Elétricos & Híbridos</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Dropdown: Estações / Localizações -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="dropdownEstacoes" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Estações
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="Lojas">
+                            <li><a class="dropdown-item" href="#">Lisboa</a></li>
+                            <li><a class="dropdown-item" href="#">Porto</a></li>
+                            <li><a class="dropdown-item" href="#">Faro</a></li>
+                            <li><a class="dropdown-item" href="#">Funchal & Ponta Delgada</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="campanhas.html">Campanhas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contactos.html">Contactos</a>
+                    </li>
+                </ul>
+
+                <!-- Área do Cliente / Reserva Rápida -->
+                <div class="d-flex align-items-center gap-2">
+                    <div class="dropdown">
+                        <button class="btn btn-outline-alucarro dropdown-toggle" type="button" id="dropdownConta" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="bi bi-person-circle me-1"></i> Área de Cliente
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownConta">
+                            <li><a class="dropdown-item" href="login.html">Iniciar Sessão</a></li>
+                            <li><a class="dropdown-item" href="#">Gerir a Minha Reserva</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="login.html">Criar Conta</a></li>
+                        </ul>
+                    </div>
+                    <a href="#reservar" class="btn btn-alucarro fw-semibold">Reservar Já</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    
+    <script src='script.js'></script>
+</body>
 </html>
