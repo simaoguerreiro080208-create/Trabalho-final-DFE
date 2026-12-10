@@ -1,176 +1,144 @@
-:root {
-    --alucarro-orange: #FF6B00;
-    --alucarro-orange-hover: #E05A00;
-    --alucarro-orange-light: #FFF3EB;
-    --alucarro-white: #FFFFFF;
-    --alucarro-dark: #222222;
-    --alucarro-btn-white: #FFFFFF;
-}
-
+/* Cores e Marca */
 .brand-accent {
-    color: var(--alucarro-orange);
-    font-weight: 700;
+    color: #FF6B00;
 }
 
-/* Barra de Navegação Principal */
+/* Navbar */
 .navbar-alucarro {
-    background-color: var(--alucarro-white);
-    border-bottom: 3px solid var(--alucarro-orange);
-    padding: 0.85rem 0;
-    transition: all 0.3s ease;
+    background-color: #FFFFFF;
+    border-bottom: 3px solid #FF6B00;
+    padding: 14px 0px;
+    transition: all 0.3s;
 }
 
-/* Classe adicionada via jQuery ao fazer scroll */
 .navbar-alucarro.scrolled {
-    padding: 0.5rem 0;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    padding: 8px 0px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
 }
 
-/* Logótipo */
 .navbar-alucarro .navbar-brand {
-    color: var(--alucarro-dark);
-    font-size: 1.5rem;
-    letter-spacing: -0.5px;
+    color: #222222;
+    font-size: 24px;
 }
 
-.navbar-alucarro .navbar-brand i,
-.navbar-alucarro .brand-accent {
-    color: var(--alucarro-orange);
+.navbar-alucarro .navbar-brand i {
+    color: #FF6B00;
+    font-size: 28px;
 }
 
 /* Links da Navbar */
 .navbar-alucarro .nav-link {
-    color: var(--alucarro-dark);
+    color: #222222;
+    font-size: 16px;
     font-weight: 500;
-    margin: 0 0.4rem;
-    padding: 0.5rem 0.75rem;
+    margin: 0px 6px;
+    padding: 8px 12px;
     border-radius: 6px;
-    transition: color 0.2s ease, background-color 0.2s ease;
 }
 
 .navbar-alucarro .nav-link:hover,
-.navbar-alucarro .nav-link:focus,
 .navbar-alucarro .nav-link.active {
-    color: var(--alucarro-orange);
-    background-color: var(--alucarro-orange-light);
+    color: #FF6B00;
+    background-color: #FFF3EB;
 }
 
-/* Menus Dropdown */
+/* Dropdowns */
 .navbar-alucarro .dropdown-menu {
     border: none;
-    border-top: 3px solid var(--alucarro-orange);
+    border-top: 3px solid #FF6B00;
     border-radius: 8px;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
-    padding: 0.5rem;
-    margin-top: 0.5rem;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.1);
+    padding: 8px;
+    margin-top: 8px;
 }
 
 .navbar-alucarro .dropdown-item {
     border-radius: 6px;
-    padding: 0.55rem 1rem;
-    color: var(--alucarro-dark);
-    font-weight: 500;
-    transition: all 0.2s ease;
+    padding: 8px 16px;
+    font-size: 15px;
+    color: #222222;
 }
 
 .navbar-alucarro .dropdown-item i {
-    color: var(--alucarro-orange);
+    color: #FF6B00;
 }
 
-.navbar-alucarro .dropdown-item:hover,
-.navbar-alucarro .dropdown-item:focus {
-    background-color: var(--alucarro-orange);
-    color: var(--alucarro-white);
+.navbar-alucarro .dropdown-item:hover {
+    background-color: #FF6B00;
+    color: #FFFFFF;
 }
 
 .navbar-alucarro .dropdown-item:hover i {
-    color: var(--alucarro-white);
+    color: #FFFFFF;
 }
 
-/* Botões Personalizados */
+/* Botões */
 .btn-alucarro {
-    background-color: var(--alucarro-orange);
-    border-color: var(--alucarro-orange);
-    color: white;
+    background-color: #FF6B00;
+    border: 1px solid #FF6B00;
+    color: #FFFFFF;
     border-radius: 6px;
-    padding: 0.5rem 1.1rem;
+    padding: 8px 18px;
+    font-weight: 600;
 }
 
 .btn-alucarro:hover {
-    background-color: var(--alucarro-orange-light);
-    border-color: var(--alucarro-orange-hover);
-    color: white;
+    background-color: #E05A00;
+    border-color: #E05A00;
+    color: #FFFFFF;
 }
 
 .btn-outline-alucarro {
-    background-color: var(--alucarro-white);
-    border: 1.5px solid var(--alucarro-orange);
-    color: var(--alucarro-white);
+    background-color: #FFFFFF;
+    border: 2px solid #FF6B00;
+    color: #FF6B00; /* Corrigido: estava branco sobre fundo branco */
     border-radius: 6px;
-    font-weight: 500;
-    transition: all 0.2s ease;
+    padding: 7px 16px;
+    font-weight: 600;
 }
 
-.btn-outline-alucarro:hover,
-.btn-outline-alucarro:focus {
-    background-color: var(--alucarro-orange-light);
-    color: var(--alucarro-orange-hover);
-    border-color: var(--alucarro-orange-hover);
+.btn-outline-alucarro:hover {
+    background-color: #FF6B00;
+    color: #FFFFFF;
 }
 
-/* Botão Hambúrguer Mobile */
-.navbar-alucarro .navbar-toggler {
-    border-color: var(--alucarro-orange);
-}
-
-.navbar-alucarro .navbar-toggler:focus {
-    box-shadow: 0 0 0 0.2rem rgba(255, 107, 0, 0.25);
-}
-
-.navbar-alucarro .navbar-toggler-icon {
-    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23FF6B00' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2.5' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
-}
-
-/* Ajustes para ecrãs móveis */
-@media (max-width: 991.98px) {
-    .navbar-alucarro .navbar-nav {
-        margin-top: 1rem;
-        margin-bottom: 1rem !important;
-    }
-
-    .navbar-alucarro .dropdown-menu {
-        box-shadow: none;
-        border-top: none;
-        border-left: 3px solid var(--alucarro-orange);
-        border-radius: 0;
-        margin-left: 1rem;
-    }
-}
-
-/* Banner Principal (Hero) */
+/* Banner Principal */
 .hero-banner {
     min-height: 520px;
-    /* Camada escura (65% a 75% de opacidade) por cima da foto do carro para dar contraste ao texto */
+    padding: 40px 0px;
     background-image: 
-        linear-gradient(rgba(18, 18, 18, 0.72), rgba(18, 18, 18, 0.62)),
+        linear-gradient(rgba(18, 18, 18, 0.7), rgba(18, 18, 18, 0.6)),
         url("IMAGENS/banner.jpg");
     background-size: cover;
     background-position: center;
-    background-repeat: no-repeat;
 }
 
 .hero-banner h1 {
-    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    font-size: 48px;
 }
 
 .hero-subtitle {
     max-width: 650px;
+    font-size: 20px;
+    font-weight: 600;
     color: #F1F1F1;
-    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
 }
 
-@media (max-width: 767.98px) {
+/* Mobile */
+@media (max-width: 991px) {
+    .navbar-alucarro .dropdown-menu {
+        box-shadow: none;
+        border-top: none;
+        border-left: 3px solid #FF6B00;
+        border-radius: 0px;
+        margin-left: 16px;
+    }
+
     .hero-banner {
         min-height: 420px;
+    }
+
+    .hero-banner h1 {
+        font-size: 32px;
     }
 }

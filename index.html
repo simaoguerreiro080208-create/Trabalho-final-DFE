@@ -1,57 +1,59 @@
 <!DOCTYPE html>
-<html lang='en'>
+<html lang="pt">
 <head>
-    <meta charset='utf-8'>
-    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>AluCarro</title>
-    <link rel='stylesheet' href='styles.css'>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="bootstrap-5.3.8-dist/js/bootstrap.min.js" rel="script">
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    
+    <!-- Bootstrap CSS e Ícones -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    
+    <!-- O teu CSS (sempre depois do Bootstrap) -->
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     
     <nav class="navbar navbar-expand-lg navbar-alucarro sticky-top">
         <div class="container">
-            <!-- Logótipo / Marca -->
-            <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
-                <i class="bi bi-car-front-fill me-2 fs-3"></i>
+            <!-- Logótipo -->
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+                <i class="bi bi-car-front-fill me-2"></i>
                 <span>Alu<span class="brand-accent">Carro</span></span>
             </a>
 
-            <!-- Botão Hambúrguer (Mobile) -->
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarAluCarro" aria-controls="navbarAluCarro" aria-expanded="false" aria-label="Alternar navegação">
+            <!-- Botão Mobile -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarAluCarro">
                 <span class="navbar-toggler-icon"></span>
             </button>
 
-            <!-- Links de Navegação -->
+            <!-- Links -->
             <div class="collapse navbar-collapse" id="navbarAluCarro">
-                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                <ul class="navbar-nav mx-auto">
                     <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="index.html">Início</a>
+                        <a class="nav-link active" href="index.html">Início</a>
                     </li>
 
-                    <!-- Dropdown: Frota -->
+                    <!-- Dropdown Frota -->
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="dropdownFrota" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
                             A Nossa Frota
                         </a>
-                        <ul class="dropdown-menu" aria-labelledby="dropdownFrota">
+                        <ul class="dropdown-menu">
                             <li><a class="dropdown-item" href="#"><i class="bi bi-fuel-pump me-2"></i>Citadinos & Económicos</a></li>
                             <li><a class="dropdown-item" href="#"><i class="bi bi-truck-front me-2"></i>SUVs & Familiares</a></li>
                             <li><a class="dropdown-item" href="#"><i class="bi bi-gem me-2"></i>Gama Executiva & Luxo</a></li>
                             <li><hr class="dropdown-divider"></li>
-                            <li><a class="dropdown-item" href="#"><i class="bi bi-lightning-charge-fill me-2"></i>100% Elétricos & Híbridos</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-lightning-charge-fill me-2"></i>Elétricos & Híbridos</a></li>
                         </ul>
                     </li>
 
-                    <!-- Dropdown: Estações / Localizações -->
+                    <!-- Dropdown Estações -->
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" id="dropdownEstacoes" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
                             Estações
                         </a>
-                        <ul class="dropdown-menu" aria-labelledby="Lojas">
+                        <ul class="dropdown-menu">
                             <li><a class="dropdown-item" href="#">Lisboa</a></li>
                             <li><a class="dropdown-item" href="#">Porto</a></li>
                             <li><a class="dropdown-item" href="#">Faro</a></li>
@@ -67,48 +69,44 @@
                     </li>
                 </ul>
 
-                <!-- Área do Cliente / Reserva Rápida -->
+                <!-- Área do Cliente -->
                 <div class="d-flex align-items-center gap-2">
                     <div class="dropdown">
-                        <button class="btn btn-outline-alucarro dropdown-toggle" type="button" id="dropdownConta" data-bs-toggle="dropdown" aria-expanded="false">
+                        <button class="btn btn-outline-alucarro dropdown-toggle" type="button" data-bs-toggle="dropdown">
                             <i class="bi bi-person-circle me-1"></i> Área de Cliente
                         </button>
-                        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownConta">
+                        <ul class="dropdown-menu dropdown-menu-end">
                             <li><a class="dropdown-item" href="login.html">Iniciar Sessão</a></li>
                             <li><a class="dropdown-item" href="#">Gerir a Minha Reserva</a></li>
                             <li><hr class="dropdown-divider"></li>
                             <li><a class="dropdown-item" href="login.html">Criar Conta</a></li>
                         </ul>
                     </div>
-                    <a href="#reservar" class="btn btn-alucarro fw-semibold">Reservar Já</a>
+                    <a href="#reservar" class="btn btn-alucarro">Reservar Já</a>
                 </div>
             </div>
         </div>
     </nav>
 
-    <!-- Banner Principal com Imagem de Fundo -->
+    <!-- Banner Principal -->
     <header class="hero-banner d-flex align-items-center text-center text-white">
-        <div class="container py-5">
-            <h1 class="display-4 fw-bold mb-3">
+        <div class="container">
+            <h1 class="fw-bold mb-3">
                 Alugue o carro ideal com a <span class="brand-accent">AluCarro</span>
             </h1>
-            <p class="lead mb-4 mx-auto hero-subtitle">
-                <strong>Frota moderna, preços transparentes e levantamento rápido nos principais aeroportos e cidades.</strong>
+            <p class="mb-4 mx-auto hero-subtitle">
+                Frota moderna, preços transparentes e levantamento rápido nos principais aeroportos e cidades.
             </p>
             <div class="d-flex justify-content-center gap-3 flex-wrap">
-                <a href="#reservar" class="btn btn-alucarro btn-lg fw-semibold px-4">
-                    Ver Viaturas Disponíveis
-                </a>
-                <a href="#campanhas" class="btn btn-alucarro btn-lg fw-semibold px-4">
-                    Conhecer Campanhas
-                </a>
+                <a href="#reservar" class="btn btn-alucarro btn-lg">Ver Viaturas Disponíveis</a>
+                <a href="#campanhas" class="btn btn-alucarro btn-lg">Conhecer Campanhas</a>
             </div>
         </div>
     </header>
 
-
-
-
-    <script src='script.js'></script>
+    <!-- jQuery, Bootstrap Bundle JS (inclui Popper para dropdowns) e o teu JS -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>

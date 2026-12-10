@@ -1,6 +1,6 @@
 $(document).ready(function () {
-    // 1. Efeito de sombra e redução de altura ao fazer scroll na página
-    $(window).on('scroll', function () {
+    // 1. Reduzir navbar ao fazer scroll
+    $(window).scroll(function () {
         if ($(this).scrollTop() > 30) {
             $('.navbar-alucarro').addClass('scrolled');
         } else {
@@ -8,33 +8,24 @@ $(document).ready(function () {
         }
     });
 
-    // 2. Abrir dropdowns ao passar o rato APENAS em ecrãs grandes (> 991px)
-    $('.navbar-alucarro .dropdown').on('mouseenter', function () {
-        if ($(window).width() > 991) {
-            const $toggle = $(this).find('.dropdown-toggle');
-            const dropdownInstance = bootstrap.Dropdown.getOrCreateInstance($toggle[0]);
-            dropdownInstance.show();
+    // 2. Abrir dropdown ao passar o rato no computador (> 991px)
+    $('.navbar-alucarro .dropdown').hover(
+        function () {
+            if ($(window).width() > 991) {
+                $(this).find('.dropdown-toggle').dropdown('show');
+            }
+        },
+        function () {
+            if ($(window).width() > 991) {
+                $(this).find('.dropdown-toggle').dropdown('hide');
+            }
         }
-    }).on('mouseleave', function () {
-        if ($(window).width() > 991) {
-            const $toggle = $(this).find('.dropdown-toggle');
-            const dropdownInstance = bootstrap.Dropdown.getOrCreateInstance($toggle[0]);
-            dropdownInstance.hide();
-        }
-    });
+    );
 
-    // 3. Atualizar estado ativo e fechar o menu mobile de forma segura
-    $('.navbar-alucarro .nav-link:not(.dropdown-toggle), .navbar-alucarro .dropdown-item').on('click', function () {
-        if ($(this).hasClass('nav-link')) {
-            $('.navbar-alucarro .nav-link').removeClass('active');
-            $(this).addClass('active');
-        }
-
-        // Fecha o menu hambúrguer apenas se estiver aberto em ecrãs pequenos
-        const navbarCollapse = document.getElementById('navbarAluCarro');
-        if ($(window).width() <= 991 && navbarCollapse.classList.contains('show')) {
-            const bsCollapse = bootstrap.Collapse.getOrCreateInstance(navbarCollapse);
-            bsCollapse.hide();
+    // 3. Fechar menu mobile ao clicar num link
+    $('.navbar-alucarro .nav-link:not(.dropdown-toggle), .navbar-alucarro .dropdown-item').click(function () {
+        if ($(window).width() <= 991) {
+            $('#navbarAluCarro').collapse('hide');
         }
     });
 });
