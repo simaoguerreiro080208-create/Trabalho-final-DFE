@@ -142,3 +142,81 @@
         font-size: 32px;
     }
 }
+
+/* Secção de Viaturas Disponíveis */
+.seccao-viaturas {
+    padding: 60px 0px;
+    background-color: #F8F9FA;
+}
+
+.titulo-seccao {
+    font-size: 32px;
+    color: #222222;
+    margin-bottom: 8px;
+}
+
+.subtitulo-seccao {
+    font-size: 16px;
+    color: #555555;
+    margin-bottom: 30px;
+}
+
+/* Cartões dos Carros */
+.card-carro {
+    background-color: #FFFFFF;
+    border: 1px solid #E0E0E0;
+    border-top: 4px solid #FF6B00;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* Ênfase na Imagem */
+.img-carro {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-bottom: 1px solid #EEEEEE;
+}
+
+.card-carro .card-body {
+    padding: 20px;
+}
+
+.titulo-carro {
+    font-size: 20px;
+    font-weight: 700;
+    color: #222222;
+    margin-bottom: 10px;
+}
+
+.texto-carro {
+    font-size: 14px;
+    color: #555555;
+    margin-bottom: 20px;
+    line-height: 21px;
+}
+
+/* Modal de Informações */
+.modal-alucarro-header {
+    background-color: #222222;
+    color: #FFFFFF;
+    border-bottom: 3px solid #FF6B00;
+}
+
+.texto-modal {
+    font-size: 16px;
+    color: #222222;
+    margin: 10px 0px;
+}
+
+/* Ajustes Mobile */
+@media (max-width: 767px) {
+    .seccao-viaturas {
+        padding: 40px 0px;
+    }
+
+    .img-carro {
+        height: 210px;
+    }
+}

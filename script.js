@@ -16,3 +16,14 @@ $(document).ready(function () {
     });
 });
 
+// 3. Mostrar informações do carro no Modal ao clicar no botão
+    $('.btn-mais-info').click(function () {
+        var modelo = $(this).data('modelo');
+        var detalhes = $(this).data('detalhes');
+
+        $('#modalCarroTitulo').text(modelo);
+        $('#modalCarroDetalhes').text(detalhes);
+
+        var modal = new bootstrap.Modal(document.getElementById('modalCarro'));
+        modal.show();
+    });
